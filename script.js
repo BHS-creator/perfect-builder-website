@@ -74,3 +74,16 @@ document.querySelector(".areas-toggle")?.addEventListener("click", function(){
   list.classList.toggle("expanded");
   this.textContent=list.classList.contains("expanded") ? "SHOW LESS" : "VIEW ALL";
 });
+
+
+// Lazy-load card background photos as they approach the viewport (keeps hero/LCP bandwidth free).
+(() => {
+  const cards = [...document.querySelectorAll("[data-bg]")];
+  if (!cards.length) return;
+  const load = el => { el.style.backgroundImage = "url('" + el.getAttribute("data-bg") + "')"; el.removeAttribute("data-bg"); };
+  if (!("IntersectionObserver" in window)) { cards.forEach(load); return; }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { load(e.target); io.unobserve(e.target); } });
+  }, { rootMargin: "600px 0px" });
+  cards.forEach(c => io.observe(c));
+})();

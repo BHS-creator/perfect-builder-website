@@ -125,3 +125,5 @@ body .site-footer{display:grid!important;grid-template-columns:1.45fr 1.15fr 1.1
     display:none!important;
   }
 }
+
+.local-links{list-style:disc;padding-left:22px;margin:12px 0;line-height:1.7}.local-links li{margin:6px 0}.local-seo .intro-copy a{color:#086247;font-weight:600;text-decoration:underline}.local-seo h3{margin-top:18px}

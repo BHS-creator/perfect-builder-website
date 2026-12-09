@@ -14,6 +14,9 @@ button:disabled{opacity:.6;cursor:wait}.error{color:#a12626;margin-top:14px;font
 footer{text-align:center;color:#65766f;font-size:12px;padding:20px}
 </style>    <meta name="robots" content="noindex, nofollow">
     <link rel="canonical" href="https://perfectbuilders.uk/invoice-check.html">
+<meta name="referrer" content="strict-origin-when-cross-origin"/>
+<link rel="manifest" href="/manifest.json"/>
+<link rel="apple-touch-icon" href="/assets/icons/icon-192.png"/>
 </head><body><header><h1>PERFECT BUILDING CONTRACTOR LTD</h1><p>Client Invoice Portal · VAT No: 525 8586 56</p></header>
 <main><div style="margin-bottom:14px"><a href="index.html" style="display:inline-block;text-decoration:none;color:#07583f;font-weight:700">← Back to company website</a></div><section class="card"><h2>Check your invoice</h2><p class="muted">Enter the invoice number and the email address registered with your invoice to view the amount paid and the remaining balance.</p>
 <form id="lookup"><label for="number">Invoice number</label><input id="number" required maxlength="80" placeholder="e.g. INV-2026-0001">
@@ -21,4 +24,4 @@ footer{text-align:center;color:#65766f;font-size:12px;padding:20px}
 <button id="submit" type="submit">View invoice</button><div id="error" class="error" role="alert"></div></form>
 <div id="result" class="result" aria-live="polite"><h2>Invoice summary</h2><div id="details"></div></div></section></main>
 <footer>Perfect Building Contractor Ltd · perfectbuilders.uk · info@perfectbuilders.uk</footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="invoice-portal.js"></script></body></html>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="invoice-portal.min.js"></script></body></html>
